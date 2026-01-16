@@ -1,0 +1,11 @@
+import os
+
+NSFW_THRESHOLD = float(os.getenv("NSFW_THRESHOLD", 0.6))
+VIOLENCE_THRESHOLD = float(os.getenv("VIOLENCE_THRESHOLD", 0.5))
+GRAPHIC_VIOLENCE_THRESHOLD = float(os.getenv("GRAPHIC_VIOLENCE_THRESHOLD", 0.5))
+HATE_THRESHOLD = float(os.getenv("HATE_THRESHOLD", 0.5))
+SELF_HARM_THRESHOLD = float(os.getenv("SELF_HARM_THRESHOLD", 0.5))
+WEAPONS_THRESHOLD = float(os.getenv("WEAPONS_THRESHOLD", 0.4))
+DRUGS_THRESHOLD = float(os.getenv("DRUGS_THRESHOLD", 0.4))
+
+DEVICE = os.getenv("DEVICE", "cpu")
